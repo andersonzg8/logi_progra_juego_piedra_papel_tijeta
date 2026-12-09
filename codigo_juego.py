@@ -57,7 +57,7 @@ while True:
     print("-----------------Deseas jugar otra vez?------------------- ")
     respuesta = input("Ingrese cualquier tecla para seguir jugando o 'N' para salir: ")
     respuesta = respuesta.upper() #usar upper() para convertir la respuesta a mayusculas
-
+    print("Respuesta:", respuesta)
     if respuesta == "N": 
         break
 
