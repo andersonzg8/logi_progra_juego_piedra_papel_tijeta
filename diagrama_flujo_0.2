@@ -1,0 +1,107 @@
+
+Algoritmo Piedra_Papel_Tijera
+	
+    Definir jugador, computadora Como Entero
+    Definir puntosJugador, puntosComputadora Como Entero
+    Definir respuesta Como Cadena
+    Definir resultado Como Cadena
+	
+    // Inicializar puntuaciones
+    puntosJugador <- 0
+    puntosComputadora <- 0
+	
+    Repetir
+		
+        // Mostrar menu
+        Escribir "===== PIEDRA, PAPEL O TIJERA ====="
+        Escribir "1. Piedra"
+        Escribir "2. Papel"
+        Escribir "3. Tijera"
+		
+        // Validar opcion del jugador
+        Repetir
+            Escribir "Selecciona una opcion:"
+            Leer jugador
+			
+            Si jugador < 1 O jugador > 3 Entonces
+                Escribir "Opcion no valida. Ingresa un numero del 1 al 3."
+            FinSi
+			
+        Hasta Que jugador >= 1 Y jugador <= 3
+		
+        // Generar eleccion de la computadora
+        computadora <- Aleatorio(1, 3)
+		
+        // Mostrar elecciones
+        Segun jugador Hacer
+            1:
+                Escribir "Tu eleccion: Piedra"
+            2:
+                Escribir "Tu eleccion: Papel"
+            3:
+                Escribir "Tu eleccion: Tijera"
+        FinSegun
+		
+        Segun computadora Hacer
+            1:
+                Escribir "Eleccion de la computadora: Piedra"
+            2:
+                Escribir "Eleccion de la computadora: Papel"
+            3:
+                Escribir "Eleccion de la computadora: Tijera"
+        FinSegun
+		
+        // Comparar elecciones
+        Si jugador = computadora Entonces
+			
+            resultado <- "EMPATE"
+			
+        Sino
+			
+            Si (jugador = 1 Y computadora = 3) O (jugador = 2 Y computadora = 1) O (jugador = 3 Y computadora = 2) Entonces
+				
+                resultado <- "GANASTE"
+                puntosJugador <- puntosJugador + 1
+				
+            Sino
+				
+                resultado <- "PERDISTE"
+                puntosComputadora <- puntosComputadora + 1
+				
+            FinSi
+			
+        FinSi
+		
+        Escribir "Resultado: ", resultado
+		
+        // Mostrar puntuaciones
+        Escribir "Puntos del jugador: ", puntosJugador
+        Escribir "Puntos de la computadora: ", puntosComputadora
+		
+        // Preguntar si desea continuar
+        Escribir "Deseas jugar otra vez?"
+        Escribir "Ingresa cualquier tecla para continuar o N para salir:"
+        Leer respuesta
+		
+        respuesta <- Mayusculas(respuesta)
+		
+    Hasta Que respuesta = "N"
+	
+    // Mostrar resultados finales
+    Escribir "===== FIN DEL JUEGO ====="
+    Escribir "Puntuacion final:"
+    Escribir "Jugador: ", puntosJugador
+    Escribir "Computadora: ", puntosComputadora
+	
+    Si puntosJugador > puntosComputadora Entonces
+        Escribir "FELICIDADES! GANASTE EL JUEGO"
+		
+    Sino
+        Si puntosJugador < puntosComputadora Entonces
+            Escribir "LA COMPUTADORA GANO EL JUEGO"
+        Sino
+            Escribir "EL JUEGO TERMINO EN EMPATE"
+        FinSi
+    FinSi
+	
+FinAlgoritmo
