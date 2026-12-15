@@ -10,9 +10,9 @@ puntosComputadora = 0
 # Bucle principal del juego
 while True:
     # Mostrar el menu
-    menu()
+    menu() #invoco la funcion menu() para mostrar el menu del juego
     # Validar la opcion del jugador
-    jugador = validar_opcion()
+    jugador = validar_opcion() #incovo la funcion validar_opcion() para validar la opcion del jugador
     # La computadora elige aleatoriamente un numero entre 1 y 3
     computadora = random.randint(1, 3)
     # Mostrar las elecciones
