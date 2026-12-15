@@ -8,7 +8,7 @@ def menu():
 # Funcion para validar la opcion del jugador
 def validar_opcion():
     while True:
-        try:
+        try: # Solicitar al jugador que ingrese una opcion
             opcion = int(input("Selecciona una opcion: "))
 
             # Verificar que el numero este entre 1 y 3
@@ -17,8 +17,9 @@ def validar_opcion():
             else:
                 print("Opcion no valida. Ingresa un numero del 1 al 3.")
 
-        except ValueError:
+        except ValueError: # Capturar el error si el jugador ingresa un valor no numerico
             print("El dato ingresado no es correcto. Debes ingresar un numero.")
+            
 
 
 # Funcion para validar si el jugador desea continuar
@@ -33,9 +34,9 @@ def validar_respuesta(respuesta):
 # Funcion para comparar las elecciones
 def comparar_elecciones(jugador, computadora):
 
-    if jugador == computadora:
+    if jugador == computadora: 
         return "EMPATE"
-
+ 
     elif (jugador == 1 and computadora == 3) or \
          (jugador == 2 and computadora == 1) or \
          (jugador == 3 and computadora == 2):
