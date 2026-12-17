@@ -40,11 +40,11 @@ def comparar_elecciones(jugador, computadora):
     elif (jugador == 1 and computadora == 3) or \
          (jugador == 2 and computadora == 1) or \
          (jugador == 3 and computadora == 2):
-        puntosJugador = puntosJugador + 1   
+          
         return "GANASTE"
 
     else:
-        puntosComputadora = puntosComputadora + 1
+        
         return "PERDISTE"
 def mostrar_eleciones(jugador, computadora):
     opciones = {1: "Piedra", 2: "Papel", 3: "Tijera"} #creo un diccionario para mostrar las elecciones
