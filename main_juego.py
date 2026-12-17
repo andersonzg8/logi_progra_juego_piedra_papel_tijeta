@@ -12,7 +12,7 @@ while True:
     # Mostrar el menu
     menu() #invoco la funcion menu() para mostrar el menu del juego
     # Validar la opcion del jugador
-    jugador = validar_opcion() #incovo la funcion validar_opcion() para validar la opcion del jugador
+    jugador = validar_opcion() #invoco la funcion validar_opcion() para validar la opcion del jugador
     # La computadora elige aleatoriamente un numero entre 1 y 3
     computadora = random.randint(1, 3)
     # Mostrar las elecciones
@@ -24,7 +24,7 @@ while True:
     if resultado == "GANASTE":
         puntosJugador += 1
     elif resultado == "PERDISTE":
-        puntosComputadora += 1
+        puntosComputadora += 1 
     # Mostrar puntuaciones
     print("Puntos del jugador:", puntosJugador)
     print("Puntos de la computadora:", puntosComputadora)
